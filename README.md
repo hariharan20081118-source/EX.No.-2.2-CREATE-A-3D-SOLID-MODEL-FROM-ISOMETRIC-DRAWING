@@ -44,11 +44,11 @@ diameters of 30 mm and 20 mm.
 
 14.Finally we extrude our project so we can complete this.
 
-sketch:
+## Sketch:
 
 <img width="807" height="682" alt="image" src="https://github.com/user-attachments/assets/14dbbe4b-1bfc-423a-84ba-9c37bc25582f" />
 
-output:
+## Output:
 
 <img width="770" height="547" alt="image" src="https://github.com/user-attachments/assets/b9d0b539-dd7e-417b-9bf5-972251ac934c" />
 
